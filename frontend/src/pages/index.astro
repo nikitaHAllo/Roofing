@@ -3,6 +3,7 @@ import { MainForm } from '../components/Form/Form';
 import Second from '../components/Second.astro';
 import Advantages from '../components/Advantages.astro';
 import Layout from '../layouts/Layout.astro';
+import AdvantagesSlider from '../components/AdvantagesSlider.astro';
 ---
 
 <Layout title="Кровельные работы в Симферополе и Крыму: монтаж и ремонт крыш с гарантией качества" description="Нужна надежная кровля в Симферополе или Крыму? Профессионально выполняем монтаж и ремонт крыш любой сложности. Гарантия качества, доступные цены, выезд специалиста. Обращайтесь – обеспечим защиту вашего дома от непогоды!">
@@ -20,6 +21,7 @@ import Layout from '../layouts/Layout.astro';
 		<MainForm client:only="react"/>
 		<Second/>
 		<Advantages/>
+		<AdvantagesSlider/>
 		<!-- <Form client:load /> -->
 	</main>
 </Layout>
